@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Movimento Consapevole</title>
+<meta name="description" content="Programmi video, guide digitali e strumenti per allenare mobilità e postura a casa, a cura della chinesiologa Mary Cera.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 24 Q12 8 26 10' fill='none' stroke='%23A6694A' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='6' cy='24' r='3' fill='%233A332C'/%3E%3Ccircle cx='26' cy='10' r='3' fill='%233A332C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Lora:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">Movimento Consapevole</a>
+  <button class="nav-toggle" aria-label="Apri il menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav">
+    <ul class="nav-links">
+      <li><a href="index.html#chi-sono">Chi sono</a></li>
+      <li><a href="index.html#metodo">Metodo</a></li>
+      <li><a href="index.html#servizi">Servizi</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="shop.html" aria-current="page">Shop</a></li>
+      <li><a href="index.html#contatti">Contatti</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="cart-link" href="cart.html" aria-label="Carrello">Carrello <span class="cart-count">0</span></a>
+      <a class="btn btn-ghost btn-sm" href="index.html#contatti">Prenota</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="section" style="padding-bottom:0;">
+    <div class="container">
+      <span class="eyebrow">Shop</span>
+      <h1 style="margin-top:0.75rem;">Percorsi e strumenti da usare a casa</h1>
+      <p class="lede" style="margin-top:1rem;">Programmi video, guide digitali, kit e percorsi 1:1: tutto quello che puoi portare avanti tra una visita e l'altra.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-row" data-filter-group=".product-card">
+        <button class="filter-btn is-active" data-category="tutti">Tutti</button>
+        <button class="filter-btn" data-category="programmi">Programmi</button>
+        <button class="filter-btn" data-category="ebook">Ebook</button>
+        <button class="filter-btn" data-category="fisico">Fisico</button>
+        <button class="filter-btn" data-category="servizi">Servizi</button>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="card product-card" data-category="programmi">
+          <div class="product-thumb"><span class="tag">Digitale</span></div>
+          <div class="product-body">
+            <div class="product-kind">Programma video · 6 settimane</div>
+            <h3>Mobilità in 6 settimane</h3>
+            <p>Percorso progressivo per recuperare mobilità di anche, spalle e colonna, con video guida e schede settimanali.</p>
+            <div class="price-row">
+              <span class="price">€ 49,00</span>
+              <button class="btn btn-accent btn-sm" data-add-to-cart data-id="programma-mobilita-6-settimane" data-name="Mobilità in 6 settimane" data-price="49.00">Aggiungi</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="ebook">
+          <div class="product-thumb"><span class="tag">Ebook</span></div>
+          <div class="product-body">
+            <div class="product-kind">Guida PDF</div>
+            <h3>Postura al lavoro</h3>
+            <p>Micro-esercizi e correzioni pratiche per chi lavora seduto tutto il giorno, da fare anche in ufficio.</p>
+            <div class="price-row">
+              <span class="price">€ 19,00</span>
+              <button class="btn btn-accent btn-sm" data-add-to-cart data-id="ebook-postura-lavoro" data-name="Postura al lavoro" data-price="19.00">Aggiungi</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="fisico">
+          <div class="product-thumb"><span class="tag">Fisico</span></div>
+          <div class="product-body">
+            <div class="product-kind">Kit · spedizione inclusa</div>
+            <h3>Fascia elastica Movimento Consapevole</h3>
+            <p>Set di 3 fasce di resistenza con guida agli esercizi essenziali di mobilità e attivazione.</p>
+            <div class="price-row">
+              <span class="price">€ 24,00</span>
+              <button class="btn btn-accent btn-sm" data-add-to-cart data-physical="true" data-id="kit-fasce-elastiche" data-name="Fascia elastica Movimento Consapevole" data-price="24.00">Aggiungi</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="servizi">
+          <div class="product-thumb"><span class="tag">Servizio</span></div>
+          <div class="product-body">
+            <div class="product-kind">Sessione singola · online</div>
+            <h3>Coaching 1:1 online</h3>
+            <p>Sessione individuale a distanza con revisione video del movimento e programmazione personalizzata.</p>
+            <div class="price-row">
+              <span class="price">€ 65,00</span>
+              <button class="btn btn-accent btn-sm" data-add-to-cart data-id="coaching-online-1a1" data-name="Coaching 1:1 online" data-price="65.00">Aggiungi</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="programmi">
+          <div class="product-thumb"><span class="tag">Abbonamento</span></div>
+          <div class="product-body">
+            <div class="product-kind">Rinnovo mensile</div>
+            <h3>Movimento quotidiano</h3>
+            <p>Nuove routine ogni settimana, 10-15 minuti al giorno, pensate per chi passa molte ore seduto.</p>
+            <div class="price-row">
+              <span class="price">€ 29,00 /mese</span>
+              <button class="btn btn-accent btn-sm" data-add-to-cart data-id="abbonamento-movimento-quotidiano" data-name="Abbonamento Movimento quotidiano" data-price="29.00">Aggiungi</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" data-category="ebook">
+          <div class="product-thumb"><span class="tag">Ebook</span></div>
+          <div class="product-body">
+            <div class="product-kind">Guida PDF</div>
+            <h3>Respirazione e core</h3>
+            <p>Come costruire stabilità del tronco partendo dal respiro, con esercizi progressivi illustrati.</p>
+            <div class="price-row">
+              <span class="price">€ 15,00</span>
+              <button class="btn btn-accent btn-sm" data-add-to-cart data-id="ebook-respirazione-core" data-name="Respirazione e core" data-price="15.00">Aggiungi</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">Movimento Consapevole</a>
+        <p>Chinesiologia del movimento — valutazione, rieducazione posturale e percorsi di mobilità, in studio a Milano e online.</p>
+      </div>
+      <div>
+        <h4>Sito</h4>
+        <ul>
+          <li><a href="index.html#chi-sono">Chi sono</a></li>
+          <li><a href="index.html#metodo">Metodo</a></li>
+          <li><a href="index.html#servizi">Servizi</a></li>
+          <li><a href="index.html#contatti">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Risorse</h4>
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="cart.html">Carrello</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Movimento Consapevole — Dott.ssa Mary Cera · P.IVA 00000000000</span>
+      <span>Sito in costruzione — versione statica</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
