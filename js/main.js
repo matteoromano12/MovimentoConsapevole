@@ -1,11 +1,6 @@
-/* Movimento Consapevole — interazioni lato client
-   Base statica: il carrello vive in localStorage, il form contatti chiama
-   /api/contact (endpoint che verrà servito dal Cloudflare Worker). */
-
 (function () {
   "use strict";
 
-  /* ---------- Nav mobile ---------- */
   function initNav() {
     var toggle = document.querySelector(".nav-toggle");
     var nav = document.querySelector(".nav");
@@ -26,7 +21,6 @@
     });
   }
 
-  /* ---------- Linea di movimento (elemento firma) ---------- */
   function initMotionLines() {
     var lines = document.querySelectorAll(".motion-line[data-animate]");
     if (!lines.length) return;
@@ -51,7 +45,6 @@
     lines.forEach(function (el) { observer.observe(el); });
   }
 
-  /* ---------- Filtri (blog / shop) ---------- */
   function initFilters() {
     document.querySelectorAll("[data-filter-group]").forEach(function (group) {
       var buttons = group.querySelectorAll(".filter-btn");
@@ -95,7 +88,6 @@
     });
   }
 
-  /* ---------- Carrello ---------- */
   var CART_KEY = "mc_cart";
 
   function getCart() {
@@ -275,7 +267,6 @@
     renderCartPage();
   }
 
-  /* ---------- Form contatti ---------- */
   function initContactForm() {
     var form = document.getElementById("contact-form");
     if (!form) return;

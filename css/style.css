@@ -1,9 +1,4 @@
-/* ==========================================================================
-   Movimento Consapevole — design tokens & base
-   ========================================================================== */
-
 :root {
-  /* colore */
   --bg: #f7f2ea;
   --bg-alt: #efe4d2;
   --surface: #ffffff;
@@ -17,28 +12,21 @@
   --line: #e3d9c8;
   --line-soft: #ede5d6;
 
-  /* tipografia */
   --font-display: "Bricolage Grotesque", system-ui, sans-serif;
   --font-body: "Lora", Georgia, serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
-  /* scala fluida */
   --step-1: clamp(2.75rem, 2rem + 3.2vw, 5rem);
   --step-2: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
   --step-3: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem);
   --step-4: clamp(1.05rem, 1rem + 0.2vw, 1.15rem);
 
-  /* layout */
   --container: 1180px;
   --gap: clamp(1.25rem, 1rem + 1vw, 2.5rem);
   --section-y: clamp(4rem, 3rem + 4vw, 7.5rem);
   --radius: 4px;
   --radius-lg: 10px;
 }
-
-/* ==========================================================================
-   Reset
-   ========================================================================== */
 
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
@@ -79,10 +67,6 @@ table { border-collapse: collapse; width: 100%; }
   outline-offset: 3px;
 }
 
-/* ==========================================================================
-   Tipografia
-   ========================================================================== */
-
 h1, h2, h3, h4 {
   font-family: var(--font-display);
   color: var(--ink);
@@ -115,10 +99,6 @@ p + p { margin-top: 1em; }
 }
 
 .text-center { text-align: center; }
-
-/* ==========================================================================
-   Layout
-   ========================================================================== */
 
 .container {
   width: 100%;
@@ -162,10 +142,6 @@ p + p { margin-top: 1em; }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
 }
 
-/* ==========================================================================
-   Bottoni
-   ========================================================================== */
-
 .btn {
   display: inline-flex;
   align-items: center;
@@ -203,10 +179,6 @@ p + p { margin-top: 1em; }
 
 .btn-sm { padding: 0.6em 1.2em; font-size: 0.75rem; }
 .btn[disabled] { opacity: 0.5; cursor: not-allowed; transform: none; }
-
-/* ==========================================================================
-   Header / Nav
-   ========================================================================== */
 
 .site-header {
   position: sticky;
@@ -322,10 +294,6 @@ p + p { margin-top: 1em; }
   body.nav-open { overflow: hidden; }
 }
 
-/* ==========================================================================
-   Hero + motion line (elemento firma)
-   ========================================================================== */
-
 .hero {
   position: relative;
   padding-top: clamp(3.5rem, 2.5rem + 4vw, 6rem);
@@ -433,7 +401,6 @@ p + p { margin-top: 1em; }
 
 .portrait-about { aspect-ratio: 4 / 5; }
 
-/* divisore a linea di movimento, tra sezioni */
 .section-divider {
   display: block;
   width: 100%;
@@ -442,10 +409,6 @@ p + p { margin-top: 1em; }
   color: var(--line);
 }
 .section-divider path { fill: none; stroke: currentColor; stroke-width: 1.5; }
-
-/* ==========================================================================
-   Statistiche / credenziali
-   ========================================================================== */
 
 .stats {
   display: grid;
@@ -473,10 +436,6 @@ p + p { margin-top: 1em; }
   color: var(--ink-soft);
   margin-top: 0.4rem;
 }
-
-/* ==========================================================================
-   Metodo (percorso reale, quindi numerato)
-   ========================================================================== */
 
 .method-list {
   display: grid;
@@ -510,10 +469,6 @@ p + p { margin-top: 1em; }
 
 .method-step h3 { margin-bottom: 0.6rem; }
 .method-step p { color: var(--ink-soft); font-size: 0.95rem; }
-
-/* ==========================================================================
-   Card generiche (servizi, articoli, prodotti)
-   ========================================================================== */
 
 .card {
   background: var(--surface);
@@ -549,10 +504,6 @@ p + p { margin-top: 1em; }
   padding: 0.35em 0.75em;
   border-radius: 999px;
 }
-
-/* ==========================================================================
-   Blog
-   ========================================================================== */
 
 .search-bar {
   position: relative;
@@ -654,7 +605,6 @@ p + p { margin-top: 1em; }
   border-bottom: 1px solid currentColor;
 }
 
-/* articolo singolo */
 .article-head { max-width: 72ch; margin-inline: auto; }
 .article-head .eyebrow { margin-bottom: 1rem; }
 .article-head h1 { font-size: var(--step-2); }
@@ -710,10 +660,6 @@ p + p { margin-top: 1em; }
   flex-wrap: wrap;
 }
 
-/* ==========================================================================
-   Shop
-   ========================================================================== */
-
 .product-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -761,7 +707,6 @@ p + p { margin-top: 1em; }
   color: var(--ink);
 }
 
-/* pagina prodotto */
 .product-detail {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -817,10 +762,6 @@ p + p { margin-top: 1em; }
 }
 .product-facts div { display: flex; justify-content: space-between; gap: 1rem; color: var(--ink-soft); }
 .product-facts strong { color: var(--ink); font-weight: 500; }
-
-/* ==========================================================================
-   Carrello
-   ========================================================================== */
 
 .cart-table th {
   text-align: left;
@@ -905,10 +846,6 @@ p + p { margin-top: 1em; }
   padding: 1rem 1.25rem;
 }
 
-/* ==========================================================================
-   Form contatti
-   ========================================================================== */
-
 .contact-layout {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -952,10 +889,6 @@ p + p { margin-top: 1em; }
 }
 .contact-info-list dd { margin-top: 0.3rem; font-size: 1.02rem; }
 
-/* ==========================================================================
-   CTA finale
-   ========================================================================== */
-
 .cta-band {
   background: var(--ink);
   color: var(--bg);
@@ -970,10 +903,6 @@ p + p { margin-top: 1em; }
 .cta-band h2 { color: var(--bg); max-width: 16ch; }
 .cta-band .btn-primary { background: var(--accent); color: var(--surface); }
 .cta-band .btn-primary:hover { background: var(--bg); color: var(--ink); }
-
-/* ==========================================================================
-   Footer
-   ========================================================================== */
 
 .site-footer {
   border-top: 1px solid var(--line);
@@ -1014,10 +943,6 @@ p + p { margin-top: 1em; }
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
-
-/* ==========================================================================
-   Pagina 404
-   ========================================================================== */
 
 .error-page {
   min-height: 70vh;
